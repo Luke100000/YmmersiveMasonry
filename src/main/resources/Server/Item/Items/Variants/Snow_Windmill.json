@@ -1,0 +1,61 @@
+{
+  "TranslationProperties": {
+    "Name": "items.Snow_Windmill.name"
+  },
+  "ItemLevel": 15,
+  "MaxStack": 100,
+  "Icon": "Icons/ItemsGenerated/Variants/Snow_Windmill.png",
+  "Categories": [
+    "Blocks.Rocks"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Snow",
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Soil_Snow",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "YmmersiveMasonry",
+        "Type": "StructuralCrafting",
+        "Categories": [
+          "Snow"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  },
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Cube",
+    "Group": "Stone",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks"
+      }
+    },
+    "Textures": [
+      {
+        "All": "BlockTextures/Snow_Windmill.png",
+        "Weight": 1
+      }
+    ],
+    "BlockParticleSetId": "Stone",
+    "ParticleColor": "#d6ebf0",
+    "BlockSoundSetId": "Stone"
+  },
+  "Tags": {
+    "Type": [
+      "Windmill"
+    ],
+    "Family": [
+      "Snow"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Stone"
+}

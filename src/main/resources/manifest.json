@@ -1,0 +1,21 @@
+{
+  "Group": "net.conczin",
+  "Name": "Ymmersive Masonry",
+  "Version": "0.0.1",
+  "Description": "Many masonry and stonework variants.",
+  "Authors": [
+    {
+      "Name": "Conczin",
+      "Email": "conczin@gmail.com",
+      "Url": "conczin.net"
+    }
+  ],
+  "Website": "conczin.net",
+  "Main": "net.conczin.YmmersiveMasonry",
+  "ServerVersion": "*",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": true,
+  "SubPlugins": []
+}

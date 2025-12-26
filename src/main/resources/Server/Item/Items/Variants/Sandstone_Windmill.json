@@ -1,0 +1,61 @@
+{
+  "TranslationProperties": {
+    "Name": "items.Sandstone_Windmill.name"
+  },
+  "ItemLevel": 15,
+  "MaxStack": 100,
+  "Icon": "Icons/ItemsGenerated/Variants/Sandstone_Windmill.png",
+  "Categories": [
+    "Blocks.Rocks"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Sandstone",
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Rock_Sandstone",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "YmmersiveMasonry",
+        "Type": "StructuralCrafting",
+        "Categories": [
+          "Sandstone"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  },
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Cube",
+    "Group": "Stone",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks"
+      }
+    },
+    "Textures": [
+      {
+        "All": "BlockTextures/Sandstone_Windmill.png",
+        "Weight": 1
+      }
+    ],
+    "BlockParticleSetId": "Stone",
+    "ParticleColor": "#b48449",
+    "BlockSoundSetId": "Stone"
+  },
+  "Tags": {
+    "Type": [
+      "Windmill"
+    ],
+    "Family": [
+      "Sandstone"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Stone"
+}

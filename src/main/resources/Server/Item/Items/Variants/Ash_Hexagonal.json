@@ -1,0 +1,61 @@
+{
+  "TranslationProperties": {
+    "Name": "items.Ash_Hexagonal.name"
+  },
+  "ItemLevel": 15,
+  "MaxStack": 100,
+  "Icon": "Icons/ItemsGenerated/Variants/Ash_Hexagonal.png",
+  "Categories": [
+    "Blocks.Rocks"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Ash",
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Soil_Ash",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "YmmersiveMasonry",
+        "Type": "StructuralCrafting",
+        "Categories": [
+          "Ash"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  },
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Cube",
+    "Group": "Stone",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks"
+      }
+    },
+    "Textures": [
+      {
+        "All": "BlockTextures/Ash_Hexagonal.png",
+        "Weight": 1
+      }
+    ],
+    "BlockParticleSetId": "Stone",
+    "ParticleColor": "#353535",
+    "BlockSoundSetId": "Stone"
+  },
+  "Tags": {
+    "Type": [
+      "Hexagonal"
+    ],
+    "Family": [
+      "Ash"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Stone"
+}

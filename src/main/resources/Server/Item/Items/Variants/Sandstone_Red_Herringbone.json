@@ -1,0 +1,61 @@
+{
+  "TranslationProperties": {
+    "Name": "items.Sandstone_Red_Herringbone.name"
+  },
+  "ItemLevel": 15,
+  "MaxStack": 100,
+  "Icon": "Icons/ItemsGenerated/Variants/Sandstone_Red_Herringbone.png",
+  "Categories": [
+    "Blocks.Rocks"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Sandstone_Red",
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Rock_Sandstone_Red",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "YmmersiveMasonry",
+        "Type": "StructuralCrafting",
+        "Categories": [
+          "Sandstone_Red"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  },
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Cube",
+    "Group": "Stone",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks"
+      }
+    },
+    "Textures": [
+      {
+        "All": "BlockTextures/Sandstone_Red_Herringbone.png",
+        "Weight": 1
+      }
+    ],
+    "BlockParticleSetId": "Stone",
+    "ParticleColor": "#784629",
+    "BlockSoundSetId": "Stone"
+  },
+  "Tags": {
+    "Type": [
+      "Herringbone"
+    ],
+    "Family": [
+      "Sandstone_Red"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Stone"
+}

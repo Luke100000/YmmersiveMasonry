@@ -1,0 +1,61 @@
+{
+  "TranslationProperties": {
+    "Name": "items.Calcite_Diamond.name"
+  },
+  "ItemLevel": 15,
+  "MaxStack": 100,
+  "Icon": "Icons/ItemsGenerated/Variants/Calcite_Diamond.png",
+  "Categories": [
+    "Blocks.Rocks"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Calcite",
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Rock_Calcite",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "YmmersiveMasonry",
+        "Type": "StructuralCrafting",
+        "Categories": [
+          "Calcite"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  },
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Cube",
+    "Group": "Stone",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks"
+      }
+    },
+    "Textures": [
+      {
+        "All": "BlockTextures/Calcite_Diamond.png",
+        "Weight": 1
+      }
+    ],
+    "BlockParticleSetId": "Stone",
+    "ParticleColor": "#90989d",
+    "BlockSoundSetId": "Stone"
+  },
+  "Tags": {
+    "Type": [
+      "Diamond"
+    ],
+    "Family": [
+      "Calcite"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Stone"
+}
