@@ -45,7 +45,6 @@ def get_masonry_blocks():
         ("Crystal_Green", "Rock_Crystal_Green_Block", 1.5),
         ("Crystal_Pink", "Rock_Crystal_Pink_Block", 1.6),
         ("Crystal_Yellow", "Rock_Crystal_Yellow_Block", 1.4),
-        ("Gold", "Rock_Gold_Brick", 1.0),
         ("Marble", "Rock_Marble", 0.9),
         ("Stone", "Rock_Stone", 1.0),
         ("Sandstone", "Rock_Sandstone", 1.0),
@@ -146,6 +145,83 @@ def get_masonry_blocks():
                 multiplier_strength=0.15,
                 height_shading=0.4,
                 light_strength=2.0,
+            ),
+            Block(
+                texture=texture,
+                resource=resource,
+                pattern="Small_Hexagons",
+                light=(0.75, 1.0),
+                roundness=0.5,
+                light_strength=1.25,
+                height_shading=0.3,
+            ),
+            Block(
+                texture=texture, resource=resource, pattern="Small_Tiles", roundness=0.6
+            ),
+            Block(texture=texture, resource=resource, pattern="Stacked_Grid"),
+            Block(texture=texture, resource=resource, pattern="Straight_Herringbone"),
+            Block(texture=texture, resource=resource, pattern="Tiles"),
+            Block(texture=texture, resource=resource, pattern="Windmill"),
+        ]
+
+        for block in new_blocks:
+            block.light_strength *= strength
+            block.light_strength *= 0.6
+
+        blocks.extend(new_blocks)
+
+    return blocks
+
+def get_metalworking_blocks():
+    blocks = []
+    for texture, resource, strength in [
+        ("Gold", "Rock_Gold_Brick", 1.0),
+    ]:
+        new_blocks = [
+            Block(
+                texture=texture,
+                resource=resource,
+                pattern="Large_Chevron",
+                light_strength=1.25,
+                height_shading=0.25,
+                multiplier_strength=0.1,
+            ),
+            Block(texture=texture, resource=resource, pattern="Crosshatch"),
+            Block(
+                texture=texture,
+                resource=resource,
+                pattern="Diamond",
+                light=(0.1, 1.0),
+                roundness=0.6,
+                light_strength=1.35,
+            ),
+            Block(
+                texture=texture,
+                resource=resource,
+                pattern="Herringbone",
+                light=(0.1, 1.0),
+                roundness=0.75,
+                light_strength=1.35,
+            ),
+            Block(
+                texture=texture,
+                resource=resource,
+                pattern="Hexagonal",
+                light=(1.0, 0.1),
+                height_shading=0.15,
+                light_strength=1.35,
+            ),
+            Block(texture=texture, resource=resource, pattern="Hopscotch"),
+            Block(texture=texture, resource=resource, pattern="Pattern"),
+            Block(texture=texture, resource=resource, pattern="Pinwheel"),
+            Block(
+                texture=texture,
+                resource=resource,
+                pattern="Small_Bricks",
+                balance=-0.5,
+                multiplier_strength=0.35,
+                height_shading=0.25,
+                light_strength=1.0,
             ),
             Block(
                 texture=texture,
