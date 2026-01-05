@@ -4,5 +4,17 @@
 
 # TODO
 
-* Custom UI?
-* Translations
+* Custom UI
+
+## Carpentry
+
+* Diagonal Panel
+* Wand planks
+* Old planks
+* Logs
+
+## Metalworking
+
+* Nailed Plates
+* Reinforced Plates
+* 2x2 Diagonal Plates

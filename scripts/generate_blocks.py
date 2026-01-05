@@ -537,3 +537,4 @@ def main(blocks: list[Block], pack: str, generate_intermediate: bool = False):
 if __name__ == "__main__":
     main(get_masonry_blocks(), "YmmersiveMasonry")
     main(get_carpentry_blocks(), "YmmersiveCarpentry")
+    main(get_metalworking_blocks(), "YmmersiveMetalwork")
