@@ -59,7 +59,7 @@
       ]
     },
     "ParticleColor": "#91999d",
-    "BlockSoundSetId": "Calcite",
+    "BlockSoundSetId": "Stone",
     "State": {
       "Definitions": {
         "Corner_Right": {

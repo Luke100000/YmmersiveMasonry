@@ -59,7 +59,7 @@
       ]
     },
     "ParticleColor": "#b9b7ab",
-    "BlockSoundSetId": "Marble",
+    "BlockSoundSetId": "Stone",
     "State": {
       "Definitions": {
         "Corner_Right": {
