@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Clay_Brick_Small_Bricks.name"
+    "Name": "variants.Clay_Brick_Small_Bricks.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

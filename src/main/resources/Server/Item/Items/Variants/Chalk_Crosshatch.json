@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Chalk_Crosshatch.name"
+    "Name": "variants.Chalk_Crosshatch.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

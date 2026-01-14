@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Chalk_Small_Hexagons.name"
+    "Name": "variants.Chalk_Small_Hexagons.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

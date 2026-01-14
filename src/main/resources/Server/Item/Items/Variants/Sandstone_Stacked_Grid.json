@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Sandstone_Stacked_Grid.name"
+    "Name": "variants.Sandstone_Stacked_Grid.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

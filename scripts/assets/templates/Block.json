@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.{name}.name"
+    "Name": "variants.{name}.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

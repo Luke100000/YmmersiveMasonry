@@ -1,0 +1,22 @@
+items.Ymmersive_Masonry_Bench.name = Masonry Bench
+items.Ymmersive_Masonry_Bench.description = Create variants from base stone blocks.
+
+ui.bench.YmmersiveMasonry = Ymmersive Masonry
+
+ui.benchCategories.Crystal_Pink = Pink Crystal
+ui.benchCategories.Crystal_Cyan = Cyan Crystal
+ui.benchCategories.Crystal_Yellow = Yellow Crystal
+ui.benchCategories.Crystal_Green = Green Crystal
+ui.benchCategories.Aqua = Aqua
+ui.benchCategories.Calcite = Calcite
+ui.benchCategories.Clay = Clay
+ui.benchCategories.Chalk = Chalk
+ui.benchCategories.Marble = Marble
+ui.benchCategories.Dirt = Dirt
+ui.benchCategories.Sandstone = Sandstone
+ui.benchCategories.Snow = Snow
+ui.benchCategories.Sandstone_Red = Red Sandstone
+ui.benchCategories.Basalt = Basalt
+ui.benchCategories.Ash = Ash
+ui.benchCategories.Sandstone_White = White Sandstone
+ui.benchCategories.Stone = Stone

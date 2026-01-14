@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Aqua_Pebble_Bricks.name"
+    "Name": "variants.Aqua_Pebble_Bricks.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

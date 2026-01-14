@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Dirt_Small_Hexagons.name"
+    "Name": "variants.Dirt_Small_Hexagons.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

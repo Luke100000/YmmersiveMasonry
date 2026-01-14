@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Dirt_Stacked_Grid.name"
+    "Name": "variants.Dirt_Stacked_Grid.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

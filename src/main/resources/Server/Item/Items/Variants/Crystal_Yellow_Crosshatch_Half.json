@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Crystal_Yellow_Crosshatch_Half.name"
+    "Name": "variants.Crystal_Yellow_Crosshatch_Half.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,
@@ -9,7 +9,6 @@
     "Blocks.Rocks"
   ],
   "PlayerAnimationsId": "Block",
-  "Set": "Crystal_Yellow",
   "Interactions": {
     "Secondary": {
       "Interactions": [
@@ -39,6 +38,7 @@
       }
     }
   },
+  "Set": "Crystal_Yellow",
   "Recipe": {
     "Input": [
       {
@@ -51,23 +51,16 @@
         "Id": "Builders",
         "Type": "StructuralCrafting",
         "Categories": [
-          "Stairs"
+          "HalfSlab"
         ]
       }
     ],
-    "OutputQuantity": 1,
+    "OutputQuantity": 2,
     "TimeSeconds": 0
   },
   "BlockType": {
     "Material": "Solid",
     "DrawType": "Model",
-    "Group": "Stone",
-    "Flags": {},
-    "Gathering": {
-      "Breaking": {
-        "GatherType": "Rocks"
-      }
-    },
     "CustomModel": "Blocks/Structures/Base_Shapes/HalfBlock.blockymodel",
     "CustomModelTexture": [
       {
@@ -75,13 +68,23 @@
         "Weight": 1
       }
     ],
+    "Group": "Stone",
     "HitboxType": "Block_Half",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks"
+      }
+    },
     "VariantRotation": "DoublePipe",
+    "BlockParticleSetId": "Stone",
     "Supporting": {
       "Down": [
         {}
       ]
     },
+    "ParticleColor": "#a38228",
+    "BlockSoundSetId": "Stone",
     "State": {
       "Definitions": {
         "Block": {
@@ -101,10 +104,7 @@
           }
         }
       }
-    },
-    "BlockParticleSetId": "Stone",
-    "ParticleColor": "#a38228",
-    "BlockSoundSetId": "Stone"
+    }
   },
   "Tags": {
     "Type": [

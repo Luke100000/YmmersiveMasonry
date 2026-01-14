@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Clay_Brick_Straight_Herringbone.name"
+    "Name": "variants.Clay_Brick_Straight_Herringbone.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

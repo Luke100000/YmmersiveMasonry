@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Basalt_Windmill.name"
+    "Name": "variants.Basalt_Windmill.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

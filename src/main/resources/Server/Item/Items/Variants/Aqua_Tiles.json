@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Aqua_Tiles.name"
+    "Name": "variants.Aqua_Tiles.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

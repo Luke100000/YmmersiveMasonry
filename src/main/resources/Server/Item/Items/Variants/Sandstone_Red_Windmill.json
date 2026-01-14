@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Sandstone_Red_Windmill.name"
+    "Name": "variants.Sandstone_Red_Windmill.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

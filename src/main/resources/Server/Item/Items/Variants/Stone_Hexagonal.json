@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Stone_Hexagonal.name"
+    "Name": "variants.Stone_Hexagonal.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

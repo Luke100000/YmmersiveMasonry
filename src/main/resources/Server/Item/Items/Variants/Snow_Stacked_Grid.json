@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Snow_Stacked_Grid.name"
+    "Name": "variants.Snow_Stacked_Grid.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Clay_Brick_Stacked_Grid.name"
+    "Name": "variants.Clay_Brick_Stacked_Grid.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

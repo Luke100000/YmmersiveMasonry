@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Basalt_Flemish_Bricks.name"
+    "Name": "variants.Basalt_Flemish_Bricks.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Sandstone_English_Bricks.name"
+    "Name": "variants.Sandstone_English_Bricks.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

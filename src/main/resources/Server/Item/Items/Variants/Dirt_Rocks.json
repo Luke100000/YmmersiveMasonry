@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Dirt_Rocks.name"
+    "Name": "variants.Dirt_Rocks.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

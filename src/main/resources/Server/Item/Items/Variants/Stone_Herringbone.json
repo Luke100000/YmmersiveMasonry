@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Stone_Herringbone.name"
+    "Name": "variants.Stone_Herringbone.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

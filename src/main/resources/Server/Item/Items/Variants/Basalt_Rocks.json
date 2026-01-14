@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Basalt_Rocks.name"
+    "Name": "variants.Basalt_Rocks.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

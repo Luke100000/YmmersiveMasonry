@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Ash_Tiles.name"
+    "Name": "variants.Ash_Tiles.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

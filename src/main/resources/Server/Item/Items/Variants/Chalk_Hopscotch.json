@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Chalk_Hopscotch.name"
+    "Name": "variants.Chalk_Hopscotch.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

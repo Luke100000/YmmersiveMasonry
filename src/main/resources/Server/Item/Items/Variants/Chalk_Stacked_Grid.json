@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Chalk_Stacked_Grid.name"
+    "Name": "variants.Chalk_Stacked_Grid.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

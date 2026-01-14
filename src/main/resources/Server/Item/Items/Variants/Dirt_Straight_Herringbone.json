@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Dirt_Straight_Herringbone.name"
+    "Name": "variants.Dirt_Straight_Herringbone.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

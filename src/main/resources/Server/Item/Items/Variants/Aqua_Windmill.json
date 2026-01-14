@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Aqua_Windmill.name"
+    "Name": "variants.Aqua_Windmill.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

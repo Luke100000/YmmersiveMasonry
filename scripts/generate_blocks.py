@@ -377,7 +377,7 @@ def get_carpentry_blocks():
 
 
 def read_language_file(path: Path) -> dict[str, str]:
-    lines = path.read_text(encoding="utf-8").splitlines()
+    lines = path.read_text(encoding="utf-8").splitlines() if path.exists() else []
     lang_dict = {}
     for line in lines:
         if "=" in line:
@@ -392,7 +392,7 @@ def main(blocks: list[Block], pack: str, generate_intermediate: bool = False):
     textures_path = "Common/BlockTextures"
     icons_path = "Common/Icons/ItemsGenerated/Variants"
     files_path = "Server/Item/Items/Variants"
-    language_path = "Server/Languages/en-US/items.lang"
+    language_path = "Server/Languages/en-US/variants.lang"
 
     assets_root = Path(__file__).parent / "assets"
 
@@ -409,7 +409,7 @@ def main(blocks: list[Block], pack: str, generate_intermediate: bool = False):
 
     templates = {
         k: (assets_root / f"templates/{k}.json").read_text(encoding="utf-8")
-        for k in ("Block", "Half", "Stairs", "Stairs_Corner", "Stairs_Corner_Inverted")
+        for k in ("Block", "Half", "Stairs")
     }
 
     language = read_language_file(pack_root / language_path)

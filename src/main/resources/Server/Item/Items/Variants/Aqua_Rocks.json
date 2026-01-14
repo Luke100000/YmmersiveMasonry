@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Aqua_Rocks.name"
+    "Name": "variants.Aqua_Rocks.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

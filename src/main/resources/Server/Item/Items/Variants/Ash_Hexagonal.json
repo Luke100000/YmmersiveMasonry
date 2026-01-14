@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Ash_Hexagonal.name"
+    "Name": "variants.Ash_Hexagonal.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

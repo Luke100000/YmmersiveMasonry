@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Calcite_English_Bricks.name"
+    "Name": "variants.Calcite_English_Bricks.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

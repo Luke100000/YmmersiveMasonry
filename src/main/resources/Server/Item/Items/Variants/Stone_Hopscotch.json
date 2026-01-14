@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Stone_Hopscotch.name"
+    "Name": "variants.Stone_Hopscotch.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

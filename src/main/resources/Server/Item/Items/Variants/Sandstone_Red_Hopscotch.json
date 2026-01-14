@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Sandstone_Red_Hopscotch.name"
+    "Name": "variants.Sandstone_Red_Hopscotch.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

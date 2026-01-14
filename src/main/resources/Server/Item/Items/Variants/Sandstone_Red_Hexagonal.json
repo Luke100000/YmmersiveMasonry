@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Sandstone_Red_Hexagonal.name"
+    "Name": "variants.Sandstone_Red_Hexagonal.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

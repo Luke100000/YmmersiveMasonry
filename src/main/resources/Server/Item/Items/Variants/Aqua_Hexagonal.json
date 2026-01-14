@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Aqua_Hexagonal.name"
+    "Name": "variants.Aqua_Hexagonal.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

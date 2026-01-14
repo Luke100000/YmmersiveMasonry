@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Stone_Pinwheel.name"
+    "Name": "variants.Stone_Pinwheel.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

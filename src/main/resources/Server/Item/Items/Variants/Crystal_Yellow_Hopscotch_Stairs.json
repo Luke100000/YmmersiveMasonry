@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Crystal_Yellow_Hopscotch_Stairs.name"
+    "Name": "variants.Crystal_Yellow_Hopscotch_Stairs.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,
@@ -22,7 +22,7 @@
         "Id": "Builders",
         "Type": "StructuralCrafting",
         "Categories": [
-          "Structural-Rock"
+          "Stairs"
         ]
       }
     ],
@@ -40,7 +40,7 @@
         "Weight": 1
       }
     ],
-    "Group": "Snow",
+    "Group": "Crystal_Yellow",
     "HitboxType": "Stairs",
     "Flags": {},
     "Gathering": {
@@ -49,6 +49,7 @@
       }
     },
     "VariantRotation": "UpDownNESW",
+    "BlockParticleSetId": "Stone",
     "Supporting": {
       "Down": [
         {}
@@ -57,17 +58,85 @@
         {}
       ]
     },
-    "ConnectedBlockShapeMaterial": {
-      "TemplateShapeAssetId": "StairConnectedBlockTemplate",
-      "TemplateShapeBlockPatterns": {
-        "Straight": "Crystal_Yellow_Hopscotch_Stairs",
-        "Corner": "Crystal_Yellow_Hopscotch_Stairs_Corner",
-        "Corner_Inverted": "Crystal_Yellow_Hopscotch_Stairs_Corner_Inverted"
+    "ParticleColor": "#a18028",
+    "BlockSoundSetId": "Crystal_Yellow",
+    "State": {
+      "Definitions": {
+        "Corner_Right": {
+          "CustomModel": "Blocks/Stairs/Ymmersive_Stairs_Corner_Right.blockymodel",
+          "HitboxType": "Stairs_Corner_Right",
+          "FlipType": "Orthogonal",
+          "Supporting": {
+            "Down": [
+              {}
+            ]
+          }
+        },
+        "Inverted_Corner_Right": {
+          "CustomModel": "Blocks/Stairs/Ymmersive_Stairs_Inverted_Corner_Right.blockymodel",
+          "HitboxType": "Stairs_Inverted_Corner_Right",
+          "FlipType": "Orthogonal",
+          "Supporting": {
+            "Down": [
+              {}
+            ],
+            "North": [
+              {}
+            ],
+            "East": [
+              {}
+            ]
+          }
+        },
+        "Corner_Left": {
+          "CustomModel": "Blocks/Stairs/Ymmersive_Stairs_Corner_Left.blockymodel",
+          "HitboxType": "Stairs_Corner_Left",
+          "FlipType": "Orthogonal",
+          "Supporting": {
+            "Down": [
+              {}
+            ]
+          }
+        },
+        "Inverted_Corner_Left": {
+          "CustomModel": "Blocks/Stairs/Ymmersive_Stairs_Inverted_Corner_Left.blockymodel",
+          "HitboxType": "Stairs_Inverted_Corner_Left",
+          "FlipType": "Orthogonal",
+          "Supporting": {
+            "Down": [
+              {}
+            ],
+            "North": [
+              {}
+            ],
+            "West": [
+              {}
+            ]
+          }
+        }
       }
     },
-    "BlockParticleSetId": "Stone",
-    "ParticleColor": "#a18028",
-    "BlockSoundSetId": "Stone"
+    "PlacementSettings": {
+      "RotationMode": "StairFacingPlayer"
+    },
+    "ConnectedBlockRuleSet": {
+      "Type": "Stair",
+      "Corner_Left": {
+        "State": "Corner_Left"
+      },
+      "Corner_Right": {
+        "State": "Corner_Right"
+      },
+      "Inverted_Corner_Left": {
+        "State": "Inverted_Corner_Left"
+      },
+      "Inverted_Corner_Right": {
+        "State": "Inverted_Corner_Right"
+      },
+      "Straight": {
+        "State": "default"
+      }
+    }
   },
   "Tags": {
     "Type": [

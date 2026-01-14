@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Clay_Brick_Hopscotch.name"
+    "Name": "variants.Clay_Brick_Hopscotch.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

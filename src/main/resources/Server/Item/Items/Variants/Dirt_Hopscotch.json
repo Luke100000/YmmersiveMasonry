@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Dirt_Hopscotch.name"
+    "Name": "variants.Dirt_Hopscotch.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

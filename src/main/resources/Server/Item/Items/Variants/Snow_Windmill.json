@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Snow_Windmill.name"
+    "Name": "variants.Snow_Windmill.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

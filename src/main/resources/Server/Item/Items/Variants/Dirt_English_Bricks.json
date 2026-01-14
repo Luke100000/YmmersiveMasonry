@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Dirt_English_Bricks.name"
+    "Name": "variants.Dirt_English_Bricks.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

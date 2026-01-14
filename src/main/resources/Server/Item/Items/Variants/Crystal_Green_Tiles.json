@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Crystal_Green_Tiles.name"
+    "Name": "variants.Crystal_Green_Tiles.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

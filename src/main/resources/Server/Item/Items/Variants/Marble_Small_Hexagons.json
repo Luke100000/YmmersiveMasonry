@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Marble_Small_Hexagons.name"
+    "Name": "variants.Marble_Small_Hexagons.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

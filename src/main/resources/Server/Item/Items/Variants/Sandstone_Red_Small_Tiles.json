@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Sandstone_Red_Small_Tiles.name"
+    "Name": "variants.Sandstone_Red_Small_Tiles.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

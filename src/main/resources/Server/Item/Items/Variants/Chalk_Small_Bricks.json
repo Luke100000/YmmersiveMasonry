@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Chalk_Small_Bricks.name"
+    "Name": "variants.Chalk_Small_Bricks.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

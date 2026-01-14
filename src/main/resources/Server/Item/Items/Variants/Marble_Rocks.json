@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Marble_Rocks.name"
+    "Name": "variants.Marble_Rocks.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

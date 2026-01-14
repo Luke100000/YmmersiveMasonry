@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Stone_Tiles.name"
+    "Name": "variants.Stone_Tiles.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

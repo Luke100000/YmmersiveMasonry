@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Dirt_Flemish_Bricks.name"
+    "Name": "variants.Dirt_Flemish_Bricks.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

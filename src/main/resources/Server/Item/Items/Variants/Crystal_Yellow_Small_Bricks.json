@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Crystal_Yellow_Small_Bricks.name"
+    "Name": "variants.Crystal_Yellow_Small_Bricks.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

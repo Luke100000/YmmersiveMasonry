@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Dirt_Windmill.name"
+    "Name": "variants.Dirt_Windmill.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

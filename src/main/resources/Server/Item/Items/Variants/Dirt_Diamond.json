@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Dirt_Diamond.name"
+    "Name": "variants.Dirt_Diamond.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

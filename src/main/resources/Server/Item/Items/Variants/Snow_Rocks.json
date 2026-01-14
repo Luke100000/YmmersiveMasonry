@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Snow_Rocks.name"
+    "Name": "variants.Snow_Rocks.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

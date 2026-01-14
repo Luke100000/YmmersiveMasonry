@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Stone_Crosshatch.name"
+    "Name": "variants.Stone_Crosshatch.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

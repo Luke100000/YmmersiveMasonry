@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Chalk_Windmill.name"
+    "Name": "variants.Chalk_Windmill.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

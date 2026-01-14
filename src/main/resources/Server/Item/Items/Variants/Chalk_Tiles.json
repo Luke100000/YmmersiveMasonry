@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Chalk_Tiles.name"
+    "Name": "variants.Chalk_Tiles.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,

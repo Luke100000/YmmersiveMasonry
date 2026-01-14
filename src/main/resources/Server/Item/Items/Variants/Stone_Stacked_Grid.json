@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "items.Stone_Stacked_Grid.name"
+    "Name": "variants.Stone_Stacked_Grid.name"
   },
   "ItemLevel": 15,
   "MaxStack": 100,
