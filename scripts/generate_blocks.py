@@ -387,7 +387,7 @@ def read_language_file(path: Path) -> dict[str, str]:
 
 
 
-def main(blocks: list[Block], pack: str, generate_intermediate: bool = False):
+def main(blocks: list[Block], pack: str, material: str, generate_intermediate: bool = False):
     pack_root = Path(__file__).parent.parent.parent / pack / "src/main/resources"
     textures_path = "Common/BlockTextures"
     icons_path = "Common/Icons/ItemsGenerated/Variants"
@@ -521,6 +521,7 @@ def main(blocks: list[Block], pack: str, generate_intermediate: bool = False):
                 .replace("{resource}", block.resource)
                 .replace("{pattern}", block.pattern)
                 .replace("{color}", color)
+                .replace("{material}", material)
             )
 
         # Generate language entries
@@ -535,6 +536,6 @@ def main(blocks: list[Block], pack: str, generate_intermediate: bool = False):
 
 
 if __name__ == "__main__":
-    main(get_masonry_blocks(), "YmmersiveMasonry")
-    main(get_carpentry_blocks(), "YmmersiveCarpentry")
-    main(get_metalworking_blocks(), "YmmersiveMetalwork")
+    main(get_masonry_blocks(), "YmmersiveMasonry", "Stone")
+    main(get_carpentry_blocks(), "YmmersiveCarpentry", "Wood")
+    main(get_metalworking_blocks(), "YmmersiveMetalwork", "Metal")

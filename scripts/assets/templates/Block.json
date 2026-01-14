@@ -32,7 +32,7 @@
   "BlockType": {
     "Material": "Solid",
     "DrawType": "Cube",
-    "Group": "Stone",
+    "Group": "{material}",
     "Flags": {},
     "Gathering": {
       "Breaking": {
@@ -45,9 +45,9 @@
         "Weight": 1
       }
     ],
-    "BlockParticleSetId": "Stone",
+    "BlockParticleSetId": "{material}",
     "ParticleColor": "{color}",
-    "BlockSoundSetId": "Stone"
+    "BlockSoundSetId": "{material}"
   },
   "Tags": {
     "Type": [
@@ -57,5 +57,5 @@
       "{texture}"
     ]
   },
-  "ItemSoundSetId": "ISS_Blocks_Stone"
+  "ItemSoundSetId": "ISS_Blocks_{material}"
 }

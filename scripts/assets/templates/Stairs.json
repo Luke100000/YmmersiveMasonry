@@ -49,7 +49,7 @@
       }
     },
     "VariantRotation": "UpDownNESW",
-    "BlockParticleSetId": "Stone",
+    "BlockParticleSetId": "{material}",
     "Supporting": {
       "Down": [
         {}
@@ -146,5 +146,5 @@
       "{texture}"
     ]
   },
-  "ItemSoundSetId": "ISS_Blocks_Stone"
+  "ItemSoundSetId": "ISS_Blocks_{material}"
 }

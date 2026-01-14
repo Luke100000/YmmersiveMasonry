@@ -68,7 +68,7 @@
         "Weight": 1
       }
     ],
-    "Group": "Stone",
+    "Group": "{material}",
     "HitboxType": "Block_Half",
     "Flags": {},
     "Gathering": {
@@ -77,14 +77,14 @@
       }
     },
     "VariantRotation": "DoublePipe",
-    "BlockParticleSetId": "Stone",
+    "BlockParticleSetId": "{material}",
     "Supporting": {
       "Down": [
         {}
       ]
     },
     "ParticleColor": "{color}",
-    "BlockSoundSetId": "Stone",
+    "BlockSoundSetId": "{material}",
     "State": {
       "Definitions": {
         "Block": {
@@ -114,5 +114,5 @@
       "{texture}"
     ]
   },
-  "ItemSoundSetId": "ISS_Blocks_Stone"
+  "ItemSoundSetId": "ISS_Blocks_{material}"
 }
