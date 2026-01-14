@@ -59,7 +59,7 @@
       ]
     },
     "ParticleColor": "{color}",
-    "BlockSoundSetId": "{texture}",
+    "BlockSoundSetId": "{material}",
     "State": {
       "Definitions": {
         "Corner_Right": {

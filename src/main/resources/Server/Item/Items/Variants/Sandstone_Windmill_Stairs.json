@@ -59,7 +59,7 @@
       ]
     },
     "ParticleColor": "#b48449",
-    "BlockSoundSetId": "Sandstone",
+    "BlockSoundSetId": "Stone",
     "State": {
       "Definitions": {
         "Corner_Right": {

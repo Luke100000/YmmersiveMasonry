@@ -59,7 +59,7 @@
       ]
     },
     "ParticleColor": "#d5eaef",
-    "BlockSoundSetId": "Snow",
+    "BlockSoundSetId": "Stone",
     "State": {
       "Definitions": {
         "Corner_Right": {

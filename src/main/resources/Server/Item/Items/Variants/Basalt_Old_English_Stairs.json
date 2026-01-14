@@ -59,7 +59,7 @@
       ]
     },
     "ParticleColor": "#474534",
-    "BlockSoundSetId": "Basalt",
+    "BlockSoundSetId": "Stone",
     "State": {
       "Definitions": {
         "Corner_Right": {
