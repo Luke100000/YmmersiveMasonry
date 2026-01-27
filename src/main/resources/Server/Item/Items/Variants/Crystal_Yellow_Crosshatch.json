@@ -13,7 +13,7 @@
   "Recipe": {
     "Input": [
       {
-        "ItemId": "Rock_Crystal_Yellow_Block",
+        "ResourceTypeId": "YmmersiveMasonry_Crystal_Yellow",
         "Quantity": 1
       }
     ],
@@ -49,6 +49,11 @@
     "ParticleColor": "#a38228",
     "BlockSoundSetId": "Stone"
   },
+  "ResourceTypes": [
+    {
+      "Id": "YmmersiveMasonry_Crystal_Yellow"
+    }
+  ],
   "Tags": {
     "Type": [
       "Crosshatch"

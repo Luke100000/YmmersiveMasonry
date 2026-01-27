@@ -1,0 +1,10 @@
+{
+  "ResourceType": {
+    "Id": "YmmersiveMasonry_Crystal_Cyan"
+  },
+  "Resources": [
+    {
+      "ItemId": "Rock_Crystal_Cyan_Block"
+    }
+  ]
+}

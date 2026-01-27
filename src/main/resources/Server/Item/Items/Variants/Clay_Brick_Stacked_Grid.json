@@ -13,7 +13,7 @@
   "Recipe": {
     "Input": [
       {
-        "ItemId": "Soil_Clay_Bricks",
+        "ResourceTypeId": "YmmersiveMasonry_Clay_Brick",
         "Quantity": 1
       }
     ],
@@ -49,6 +49,17 @@
     "ParticleColor": "#62351a",
     "BlockSoundSetId": "Stone"
   },
+  "ResourceTypes": [
+    {
+      "Id": "YmmersiveMasonry_Clay_Brick"
+    },
+    {
+      "Id": "Bricks"
+    },
+    {
+      "Id": "Soil_Clay_Brick"
+    }
+  ],
   "Tags": {
     "Type": [
       "Stacked_Grid"

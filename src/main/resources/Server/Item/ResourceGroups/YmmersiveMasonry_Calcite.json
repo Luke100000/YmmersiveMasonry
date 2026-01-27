@@ -1,0 +1,13 @@
+{
+  "ResourceType": {
+    "Id": "YmmersiveMasonry_Calcite"
+  },
+  "Resources": [
+    {
+      "ResourceTypeId": "Rock_Calcite"
+    },
+    {
+      "ResourceTypeId": "Rock_Calcite_Brick"
+    }
+  ]
+}

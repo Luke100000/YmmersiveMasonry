@@ -13,7 +13,7 @@
   "Recipe": {
     "Input": [
       {
-        "ItemId": "Rock_Calcite",
+        "ResourceTypeId": "YmmersiveMasonry_Calcite",
         "Quantity": 1
       }
     ],
@@ -49,6 +49,17 @@
     "ParticleColor": "#8a9397",
     "BlockSoundSetId": "Stone"
   },
+  "ResourceTypes": [
+    {
+      "Id": "YmmersiveMasonry_Calcite"
+    },
+    {
+      "Id": "Bricks"
+    },
+    {
+      "Id": "Rock_Calcite_Brick"
+    }
+  ],
   "Tags": {
     "Type": [
       "Small_Tiles"

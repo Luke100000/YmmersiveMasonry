@@ -1,0 +1,13 @@
+{
+  "ResourceType": {
+    "Id": "YmmersiveMasonry_Sandstone"
+  },
+  "Resources": [
+    {
+      "ResourceTypeId": "Rock_Sandstone"
+    },
+    {
+      "ResourceTypeId": "Rock_Sandstone_Brick"
+    }
+  ]
+}

@@ -1,6 +1,8 @@
 items.Ymmersive_Masonry_Bench.name = Masonry Bench
 items.Ymmersive_Masonry_Bench.description = Create variants from base stone blocks.
 
+ymmersiveMasonry.resourceGroupsMissing = Ymmersive Masonry requires "Resource Groups" for most recipes!
+
 ui.bench.YmmersiveMasonry = Ymmersive Masonry
 
 ui.benchCategories.Crystal_Pink = Pink Crystal

@@ -1,3 +1,8 @@
+# 1.1.0
+
+* Integrated Resource Groups to allow better crafting recipes (Bench now accepts stone, cobble, bricks, etc.)
+* Added resource groups to variants (E.g.: Aqua bricks are now classified as Bricks)
+
 # 1.0.1
 
 * Fixed stairs
@@ -9,6 +14,15 @@
 # TODO
 
 * Custom UI
+
+## Masonry
+
+* Ledgestone
+* Quartzite
+* Runic
+* Peachstone
+* Volcanic
+* Shale
 
 ## Carpentry
 

@@ -1,0 +1,13 @@
+{
+  "ResourceType": {
+    "Id": "YmmersiveMasonry_Clay_Brick"
+  },
+  "Resources": [
+    {
+      "ResourceTypeId": "Soil_Clay_Brick"
+    },
+    {
+      "ItemId": "Soil_Clay"
+    }
+  ]
+}

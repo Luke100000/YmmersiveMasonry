@@ -13,7 +13,7 @@
   "Recipe": {
     "Input": [
       {
-        "ItemId": "Rock_Chalk",
+        "ResourceTypeId": "YmmersiveMasonry_Chalk",
         "Quantity": 1
       }
     ],
@@ -49,6 +49,20 @@
     "ParticleColor": "#d3cec7",
     "BlockSoundSetId": "Stone"
   },
+  "ResourceTypes": [
+    {
+      "Id": "YmmersiveMasonry_Chalk"
+    },
+    {
+      "Id": "Rock"
+    },
+    {
+      "Id": "Bricks"
+    },
+    {
+      "Id": "Rock_Chalk_Brick"
+    }
+  ],
   "Tags": {
     "Type": [
       "Pinwheel"

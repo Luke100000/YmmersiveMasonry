@@ -13,7 +13,7 @@
   "Recipe": {
     "Input": [
       {
-        "ItemId": "Soil_Snow",
+        "ResourceTypeId": "YmmersiveMasonry_Snow",
         "Quantity": 1
       }
     ],
@@ -49,6 +49,17 @@
     "ParticleColor": "#d0e7ed",
     "BlockSoundSetId": "Stone"
   },
+  "ResourceTypes": [
+    {
+      "Id": "YmmersiveMasonry_Snow"
+    },
+    {
+      "Id": "Bricks"
+    },
+    {
+      "Id": "Soil_Snow_Brick"
+    }
+  ],
   "Tags": {
     "Type": [
       "Hopscotch"

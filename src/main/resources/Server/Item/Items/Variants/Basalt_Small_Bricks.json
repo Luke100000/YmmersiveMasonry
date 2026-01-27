@@ -13,7 +13,7 @@
   "Recipe": {
     "Input": [
       {
-        "ItemId": "Rock_Basalt",
+        "ResourceTypeId": "YmmersiveMasonry_Basalt",
         "Quantity": 1
       }
     ],
@@ -49,6 +49,17 @@
     "ParticleColor": "#484534",
     "BlockSoundSetId": "Stone"
   },
+  "ResourceTypes": [
+    {
+      "Id": "YmmersiveMasonry_Basalt"
+    },
+    {
+      "Id": "Bricks"
+    },
+    {
+      "Id": "Rock_Basalt_Brick"
+    }
+  ],
   "Tags": {
     "Type": [
       "Small_Bricks"

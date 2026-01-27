@@ -13,7 +13,7 @@
   "Recipe": {
     "Input": [
       {
-        "ItemId": "Rock_Stone",
+        "ResourceTypeId": "YmmersiveMasonry_Stone",
         "Quantity": 1
       }
     ],
@@ -49,6 +49,17 @@
     "ParticleColor": "#757356",
     "BlockSoundSetId": "Stone"
   },
+  "ResourceTypes": [
+    {
+      "Id": "YmmersiveMasonry_Stone"
+    },
+    {
+      "Id": "Bricks"
+    },
+    {
+      "Id": "Rock_Stone_Brick"
+    }
+  ],
   "Tags": {
     "Type": [
       "Large_Chevron"

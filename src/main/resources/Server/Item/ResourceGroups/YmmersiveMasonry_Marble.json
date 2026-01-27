@@ -1,0 +1,13 @@
+{
+  "ResourceType": {
+    "Id": "YmmersiveMasonry_Marble"
+  },
+  "Resources": [
+    {
+      "ResourceTypeId": "Rock_Marble"
+    },
+    {
+      "ResourceTypeId": "Rock_Marble_Brick"
+    }
+  ]
+}

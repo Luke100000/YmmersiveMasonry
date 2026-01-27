@@ -13,7 +13,7 @@
   "Recipe": {
     "Input": [
       {
-        "ItemId": "Soil_Dirt",
+        "ResourceTypeId": "YmmersiveMasonry_Dirt",
         "Quantity": 1
       }
     ],
@@ -49,6 +49,14 @@
     "ParticleColor": "#86632c",
     "BlockSoundSetId": "Stone"
   },
+  "ResourceTypes": [
+    {
+      "Id": "YmmersiveMasonry_Dirt"
+    },
+    {
+      "Id": "Soils"
+    }
+  ],
   "Tags": {
     "Type": [
       "Flemish_Bricks"

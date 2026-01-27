@@ -1,0 +1,10 @@
+{
+  "ResourceType": {
+    "Id": "YmmersiveMasonry_Dirt"
+  },
+  "Resources": [
+    {
+      "ItemId": "Soil_Dirt"
+    }
+  ]
+}

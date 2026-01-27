@@ -13,7 +13,7 @@
   "Recipe": {
     "Input": [
       {
-        "ItemId": "Soil_Ash",
+        "ResourceTypeId": "YmmersiveMasonry_Ash",
         "Quantity": 1
       }
     ],
@@ -49,6 +49,11 @@
     "ParticleColor": "#2d2e2e",
     "BlockSoundSetId": "Stone"
   },
+  "ResourceTypes": [
+    {
+      "Id": "YmmersiveMasonry_Ash"
+    }
+  ],
   "Tags": {
     "Type": [
       "Pebble_Bricks"

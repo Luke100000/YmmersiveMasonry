@@ -13,7 +13,7 @@
   "Recipe": {
     "Input": [
       {
-        "ItemId": "Rock_Crystal_Cyan_Block",
+        "ResourceTypeId": "YmmersiveMasonry_Crystal_Cyan",
         "Quantity": 1
       }
     ],
@@ -49,6 +49,11 @@
     "ParticleColor": "#2699d0",
     "BlockSoundSetId": "Stone"
   },
+  "ResourceTypes": [
+    {
+      "Id": "YmmersiveMasonry_Crystal_Cyan"
+    }
+  ],
   "Tags": {
     "Type": [
       "Herringbone"

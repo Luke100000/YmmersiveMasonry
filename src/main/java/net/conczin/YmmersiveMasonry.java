@@ -1,25 +1,31 @@
 package net.conczin;
 
+import com.hypixel.hytale.common.plugin.PluginIdentifier;
+import com.hypixel.hytale.server.core.Message;
+import com.hypixel.hytale.server.core.event.events.player.PlayerReadyEvent;
 import com.hypixel.hytale.server.core.plugin.JavaPlugin;
 import com.hypixel.hytale.server.core.plugin.JavaPluginInit;
+import com.hypixel.hytale.server.core.plugin.PluginBase;
+import com.hypixel.hytale.server.core.plugin.PluginManager;
 
 import javax.annotation.Nonnull;
+import java.awt.*;
 
 
 public class YmmersiveMasonry extends JavaPlugin {
-    private static YmmersiveMasonry instance;
-
     public YmmersiveMasonry(@Nonnull JavaPluginInit init) {
         super(init);
-        instance = this;
     }
 
     @Override
     protected void setup() {
-
+        PluginBase plugin = PluginManager.get().getPlugin(PluginIdentifier.fromString("Conczin:Resource Groups"));
+        if (plugin == null) {
+            getEventRegistry().registerGlobal(PlayerReadyEvent.class, this::onPlayerConnect);
+        }
     }
 
-    public static YmmersiveMasonry getInstance() {
-        return instance;
+    private void onPlayerConnect(PlayerReadyEvent event) {
+        event.getPlayer().sendMessage(Message.translation("server.ymmersiveMasonry.resourceGroupsMissing").color(Color.ORANGE));
     }
 }

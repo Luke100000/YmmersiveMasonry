@@ -13,7 +13,7 @@
   "Recipe": {
     "Input": [
       {
-        "ItemId": "Rock_Marble",
+        "ResourceTypeId": "YmmersiveMasonry_Marble",
         "Quantity": 1
       }
     ],
@@ -49,6 +49,17 @@
     "ParticleColor": "#b2b1a4",
     "BlockSoundSetId": "Stone"
   },
+  "ResourceTypes": [
+    {
+      "Id": "YmmersiveMasonry_Marble"
+    },
+    {
+      "Id": "Bricks"
+    },
+    {
+      "Id": "Rock_Marble_Brick"
+    }
+  ],
   "Tags": {
     "Type": [
       "Small_Tiles"

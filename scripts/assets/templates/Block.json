@@ -13,7 +13,7 @@
   "Recipe": {
     "Input": [
       {
-        "ItemId": "{resource}",
+        "ResourceTypeId": "{pack}_{texture}",
         "Quantity": 1
       }
     ],
@@ -49,6 +49,11 @@
     "ParticleColor": "{color}",
     "BlockSoundSetId": "{material}"
   },
+  "ResourceTypes": [
+    {
+      "Id": "{pack}_{texture}"
+    }
+  ],
   "Tags": {
     "Type": [
       "{pattern}"

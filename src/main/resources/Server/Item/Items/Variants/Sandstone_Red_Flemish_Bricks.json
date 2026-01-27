@@ -13,7 +13,7 @@
   "Recipe": {
     "Input": [
       {
-        "ItemId": "Rock_Sandstone_Red",
+        "ResourceTypeId": "YmmersiveMasonry_Sandstone_Red",
         "Quantity": 1
       }
     ],
@@ -49,6 +49,17 @@
     "ParticleColor": "#7a492b",
     "BlockSoundSetId": "Stone"
   },
+  "ResourceTypes": [
+    {
+      "Id": "YmmersiveMasonry_Sandstone_Red"
+    },
+    {
+      "Id": "Bricks"
+    },
+    {
+      "Id": "Rock_Sandstone_Red_Brick"
+    }
+  ],
   "Tags": {
     "Type": [
       "Flemish_Bricks"

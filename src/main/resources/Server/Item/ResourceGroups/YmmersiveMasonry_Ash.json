@@ -1,0 +1,10 @@
+{
+  "ResourceType": {
+    "Id": "YmmersiveMasonry_Ash"
+  },
+  "Resources": [
+    {
+      "ItemId": "Soil_Ash"
+    }
+  ]
+}

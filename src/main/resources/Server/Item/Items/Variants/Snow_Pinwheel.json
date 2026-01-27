@@ -13,7 +13,7 @@
   "Recipe": {
     "Input": [
       {
-        "ItemId": "Soil_Snow",
+        "ResourceTypeId": "YmmersiveMasonry_Snow",
         "Quantity": 1
       }
     ],
@@ -49,6 +49,17 @@
     "ParticleColor": "#d4e9ee",
     "BlockSoundSetId": "Stone"
   },
+  "ResourceTypes": [
+    {
+      "Id": "YmmersiveMasonry_Snow"
+    },
+    {
+      "Id": "Bricks"
+    },
+    {
+      "Id": "Soil_Snow_Brick"
+    }
+  ],
   "Tags": {
     "Type": [
       "Pinwheel"

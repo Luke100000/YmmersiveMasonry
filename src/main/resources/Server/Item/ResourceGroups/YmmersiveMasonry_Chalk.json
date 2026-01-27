@@ -1,0 +1,13 @@
+{
+  "ResourceType": {
+    "Id": "YmmersiveMasonry_Chalk"
+  },
+  "Resources": [
+    {
+      "ResourceTypeId": "Rock_Chalk"
+    },
+    {
+      "ResourceTypeId": "Rock_Chalk_Brick"
+    }
+  ]
+}

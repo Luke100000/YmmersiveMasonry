@@ -13,7 +13,7 @@
   "Recipe": {
     "Input": [
       {
-        "ItemId": "Rock_Crystal_Pink_Block",
+        "ResourceTypeId": "YmmersiveMasonry_Crystal_Pink",
         "Quantity": 1
       }
     ],
@@ -49,6 +49,11 @@
     "ParticleColor": "#d35d85",
     "BlockSoundSetId": "Stone"
   },
+  "ResourceTypes": [
+    {
+      "Id": "YmmersiveMasonry_Crystal_Pink"
+    }
+  ],
   "Tags": {
     "Type": [
       "Hexagonal"

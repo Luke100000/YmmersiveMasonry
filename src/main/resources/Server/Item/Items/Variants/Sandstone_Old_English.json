@@ -13,7 +13,7 @@
   "Recipe": {
     "Input": [
       {
-        "ItemId": "Rock_Sandstone",
+        "ResourceTypeId": "YmmersiveMasonry_Sandstone",
         "Quantity": 1
       }
     ],
@@ -49,6 +49,17 @@
     "ParticleColor": "#b58448",
     "BlockSoundSetId": "Stone"
   },
+  "ResourceTypes": [
+    {
+      "Id": "YmmersiveMasonry_Sandstone"
+    },
+    {
+      "Id": "Bricks"
+    },
+    {
+      "Id": "Rock_Sandstone_Brick"
+    }
+  ],
   "Tags": {
     "Type": [
       "Old_English"

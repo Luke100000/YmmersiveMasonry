@@ -13,7 +13,7 @@
   "Recipe": {
     "Input": [
       {
-        "ItemId": "Rock_Aqua",
+        "ResourceTypeId": "YmmersiveMasonry_Aqua",
         "Quantity": 1
       }
     ],
@@ -49,6 +49,17 @@
     "ParticleColor": "#2c4f4a",
     "BlockSoundSetId": "Stone"
   },
+  "ResourceTypes": [
+    {
+      "Id": "YmmersiveMasonry_Aqua"
+    },
+    {
+      "Id": "Bricks"
+    },
+    {
+      "Id": "Rock_Aqua_Brick"
+    }
+  ],
   "Tags": {
     "Type": [
       "Pinwheel"

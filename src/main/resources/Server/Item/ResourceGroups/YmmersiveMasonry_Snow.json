@@ -1,0 +1,13 @@
+{
+  "ResourceType": {
+    "Id": "YmmersiveMasonry_Snow"
+  },
+  "Resources": [
+    {
+      "ItemId": "Soil_Snow"
+    },
+    {
+      "ResourceTypeId": "Soil_Snow_Brick"
+    }
+  ]
+}
