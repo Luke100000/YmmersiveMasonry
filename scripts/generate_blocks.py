@@ -295,17 +295,17 @@ def get_carpentry_blocks():
     blocks = []
 
     for texture, resources, reference, strength in [
-        ("Blackwood", ["#Wood_Blackwood_Planks"], "Wood_Blackwood_Planks", 1.0),
-        ("Darkwood", ["#Wood_Darkwood_Planks"], "Wood_Darkwood_Planks", 1.0),
-        ("Deadwood", ["#Wood_Deadwood_Planks"], "Wood_Deadwood_Planks", 1.1),
-        ("Drywood", ["#Wood_Drywood_Planks"], "Wood_Drywood_Planks", 1.2),
-        ("Goldenwood", ["#Wood_Goldenwood_Planks"], "Wood_Goldenwood_Planks", 0.95),
-        ("Greenwood", ["#Wood_Greenwood_Planks"], "Wood_Greenwood_Planks", 1.25),
-        ("Hardwood", ["#Wood_Hardwood_Planks"], "Wood_Hardwood_Planks", 1.0),
-        ("Lightwood", ["#Wood_Lightwood_Planks"], "Wood_Lightwood_Planks", 1.25),
-        ("Redwood", ["#Wood_Redwood_Planks"], "Wood_Redwood_Planks", 1.0),
-        ("Softwood", ["#Wood_Softwood_Planks"], "Wood_Softwood_Planks", 1.1),
-        ("Tropicalwood", ["#Wood_Tropicalwood_Planks"], "Wood_Tropicalwood_Planks", 1.35),
+        ("Blackwood", ["Wood_Blackwood_Planks", "#Wood_Blackwood_Trunk"], "Wood_Blackwood_Planks", 1.0),
+        ("Darkwood", ["Wood_Darkwood_Planks", "#Wood_Darkwood_Trunk"], "Wood_Darkwood_Planks", 1.0),
+        ("Deadwood", ["Wood_Deadwood_Planks", "#Wood_Deadwood_Trunk"], "Wood_Deadwood_Planks", 1.1),
+        ("Drywood", ["Wood_Drywood_Planks", "#Wood_Drywood_Trunk"], "Wood_Drywood_Planks", 1.2),
+        ("Goldenwood", ["Wood_Goldenwood_Planks", "#Wood_Goldenwood_Trunk"], "Wood_Goldenwood_Planks", 0.95),
+        ("Greenwood", ["Wood_Greenwood_Planks", "#Wood_Greenwood_Trunk"], "Wood_Greenwood_Planks", 1.25),
+        ("Hardwood", ["Wood_Hardwood_Planks", "#Wood_Hardwood_Trunk"], "Wood_Hardwood_Planks", 1.0),
+        ("Lightwood", ["Wood_Lightwood_Planks", "#Wood_Lightwood_Trunk"], "Wood_Lightwood_Planks", 1.25),
+        ("Redwood", ["Wood_Redwood_Planks", "#Wood_Redwood_Trunk"], "Wood_Redwood_Planks", 1.0),
+        ("Softwood", ["Wood_Softwood_Planks", "#Wood_Softwood_Trunk"], "Wood_Softwood_Planks", 1.1),
+        ("Tropicalwood", ["Wood_Tropicalwood_Planks", "#Wood_Tropicalwood_Trunk"], "Wood_Tropicalwood_Planks", 1.35),
     ]:
         new_blocks = [
             Block(
