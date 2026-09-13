@@ -458,6 +458,7 @@ def load_resource_types_from_hytale(reference: str) -> list:
 
 
 def main(blocks: list[Block], pack: str, material: str, generate_intermediate: bool = False):
+    gather_type = "Woods" if material == "Wood" else "Rocks"
     pack_root = Path(__file__).parent.parent.parent / pack / "src/main/resources"
     textures_path = "Common/BlockTextures"
     icons_path = "Common/Icons/ItemsGenerated/Variants"
@@ -639,6 +640,7 @@ def main(blocks: list[Block], pack: str, material: str, generate_intermediate: b
                 .replace("{pattern}", block.pattern)
                 .replace("{color}", color)
                 .replace("{material}", material)
+                .replace("{gather_type}", gather_type)
             )
 
             # The block has the reference blocks resource types as well

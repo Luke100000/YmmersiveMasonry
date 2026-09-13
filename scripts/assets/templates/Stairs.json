@@ -45,7 +45,7 @@
     "Flags": {},
     "Gathering": {
       "Breaking": {
-        "GatherType": "Rocks"
+        "GatherType": "{gather_type}"
       }
     },
     "VariantRotation": "UpDownNESW",
